@@ -1,5 +1,6 @@
-# nekoOS minimal GApps (Google-signed PRESIGNED prebuilts; GmsCore/Phonesky/GSF payload
-# from NikGapps-16 core 2026-02-04 since 2026-12-06, PartnerSetup/Feedback + XMLs MindTheGapps-derived)
+# nekoOS minimal GApps (Google-signed PRESIGNED prebuilts; payload from
+# MindTheGapps-16.0.0-arm64-20261023_034858 (official, LineageOS wiki linked)
+# since build22 2026-12-07; GmsOverlay also MTG-16, other overlays/XMLs neko-gapps)
 PRODUCT_COPY_FILES += \
     vendor/neko-gapps/files/product/etc/default-permissions/default-permissions-google.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-google.xml \
     vendor/neko-gapps/files/product/etc/default-permissions/default-permissions-mtg.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-mtg.xml \

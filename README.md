@@ -15,6 +15,7 @@ nekoOS 2.0 の GMS 同梱版が使う、最小 GMS（Google Play services / Play
 **Google アプリの APK 実体は含まれません。**
 ビルドする場合は、各自で入手した GApps パッケージのファイルを
 `files/` 以下に Android.mk の定義に沿って配置してください。
+配線は MindTheGapps-16.0.0-arm64-20261023_034858（build22 以降）のペイロードを想定しています。
 （fsverity 用証明書などのペイロード側ファイルも同様に各自で配置してください。）
 
 Google のアプリ・商標の権利は Google LLC に帰属します。
